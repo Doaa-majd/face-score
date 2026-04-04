@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply antialiased;
+    }
+    body {
+        @apply min-h-screen text-white;
+        background-color: #0b0f1a;
+    }
+}
+
+@layer components {
+    .fs-glass {
+        @apply rounded-2xl border border-white/[0.08] bg-white/[0.04] shadow-glow-indigo backdrop-blur-xl;
+    }
+
+    .fs-glass-hover {
+        @apply transition-all duration-300 ease-out hover:border-indigo-500/30 hover:bg-white/[0.06] hover:shadow-glow-indigo;
+    }
+}
