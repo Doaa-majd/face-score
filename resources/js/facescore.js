@@ -30,18 +30,18 @@ function renderPlatformCards(platforms) {
     container.innerHTML = platforms
         .map(
             (p) => `
-        <article class="fs-glass fs-glass-hover p-6 transition-transform duration-300 hover:-translate-y-0.5">
-            <div class="flex flex-wrap items-end justify-between gap-3">
-                <h3 class="text-base font-semibold text-white">${escapeHtml(p.name)}</h3>
-                <div class="flex items-baseline gap-1">
+        <article class="fs-glass fs-glass-hover p-7 transition-transform duration-300 hover:-translate-y-0.5">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+                <h3 class="text-[0.9375rem] font-semibold tracking-tight text-white">${escapeHtml(p.name)}</h3>
+                <div class="flex items-baseline gap-1.5">
                     <span class="text-4xl font-bold tracking-tight text-fs-accent">${escapeHtml(String(p.score))}</span>
-                    <span class="text-sm text-slate-500">/10</span>
+                    <span class="text-sm text-slate-500/90">/10</span>
                 </div>
             </div>
-            <p class="mt-3 text-sm leading-relaxed text-slate-300">${escapeHtml(p.insight)}</p>
-            <div class="mt-4 border-t border-white/10 pt-4">
-                <p class="text-xs font-medium uppercase tracking-wider text-slate-500">Tips</p>
-                <ul class="mt-2 list-disc space-y-1.5 pl-5 text-sm text-slate-400">
+            <p class="mt-4 text-sm leading-relaxed text-slate-300/95">${escapeHtml(p.insight)}</p>
+            <div class="mt-5 border-t border-white/[0.09] pt-5">
+                <p class="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500/90">Tips</p>
+                <ul class="mt-2.5 list-disc space-y-2 pl-5 text-sm leading-relaxed text-slate-400/95">
                     ${p.tips.map((t) => `<li>${escapeHtml(t)}</li>`).join('')}
                 </ul>
             </div>

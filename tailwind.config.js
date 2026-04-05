@@ -16,8 +16,10 @@ export default {
                 sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
             },
             boxShadow: {
-                'glow-indigo': '0 0 40px -8px rgba(99, 102, 241, 0.35)',
-                'glow-cyan': '0 0 24px -6px rgba(34, 211, 238, 0.25)',
+                'glow-indigo': '0 0 44px -10px rgba(99, 102, 241, 0.32)',
+                'glow-cyan': '0 0 28px -8px rgba(34, 211, 238, 0.22)',
+                'preview-avatar':
+                    '0 0 0 1px rgba(99, 102, 241, 0.22), 0 0 36px -10px rgba(99, 102, 241, 0.28), 0 0 24px -12px rgba(34, 211, 238, 0.14)',
             },
             transitionDuration: {
                 400: '400ms',

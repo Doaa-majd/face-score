@@ -14,10 +14,10 @@
 
 @layer components {
     .fs-glass {
-        @apply rounded-2xl border border-white/[0.08] bg-white/[0.04] shadow-glow-indigo backdrop-blur-xl;
+        @apply rounded-2xl border border-white/[0.09] bg-white/[0.035] shadow-glow-indigo backdrop-blur-xl;
     }
 
     .fs-glass-hover {
-        @apply transition-all duration-300 ease-out hover:border-indigo-500/30 hover:bg-white/[0.06] hover:shadow-glow-indigo;
+        @apply transition-all duration-300 ease-out hover:border-indigo-500/35 hover:bg-white/[0.055] hover:shadow-glow-indigo;
     }
 }
