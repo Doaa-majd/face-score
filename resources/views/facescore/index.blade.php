@@ -17,7 +17,7 @@
         </div>
     </header>
 
-    <main class="relative z-10 mx-auto max-w-5xl px-5 py-12 sm:px-7 sm:py-16">
+    <main class="relative z-10 mx-auto max-w-5xl px-5 py-12 sm:px-7 sm:py-10">
         <p id="error-banner" class="mb-8 hidden rounded-2xl border border-red-500/25 bg-red-500/[0.08] px-5 py-3.5 text-sm leading-relaxed text-red-100/95 shadow-sm shadow-red-950/20" role="alert"></p>
 
         {{-- State 1: Upload --}}
@@ -25,7 +25,7 @@
             id="upload-state"
             class="mx-auto max-w-xl transition-all duration-400 ease-out"
         >
-            <div class="fs-glass fs-glass-hover p-9 sm:p-11">
+            <div class="fs-glass fs-glass-hover p-9 sm:p-9">
                 <div class="text-center">
                     <h2 class="text-2xl font-semibold tracking-tight text-white">Analyze your photo</h2>
                     <p class="mt-3 text-sm leading-relaxed text-slate-400/90">Upload a portrait or headshot. We’ll score how it may perform across major platforms.</p>
@@ -33,7 +33,7 @@
 
                 <div
                     id="drop-zone"
-                    class="group/dz relative mt-9 flex min-h-[208px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-white/12 bg-white/[0.025] px-7 py-11 text-center shadow-inner shadow-black/10 transition-all duration-300 ease-out hover:border-indigo-500/45 hover:bg-white/[0.045]"
+                    class="group/dz relative mt-6 flex min-h-[180px] cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-white/12 bg-white/[0.025] px-7 py-10 text-center shadow-inner shadow-black/10 transition-all duration-300 ease-out hover:border-indigo-500/45 hover:bg-white/[0.045]"
                 >
                     <input type="file" id="image-input" name="image" accept="image/*" class="sr-only" tabindex="-1">
                     <div class="rounded-full bg-indigo-500/[0.14] p-3.5 text-fs-primary shadow-sm shadow-indigo-950/30 ring-1 ring-indigo-500/25 transition-transform duration-300 group-hover/dz:scale-105">
@@ -46,7 +46,7 @@
                     <button
                         type="button"
                         id="choose-btn"
-                        class="mt-7 inline-flex min-h-[2.75rem] items-center justify-center rounded-xl border border-white/[0.12] bg-white/[0.055] px-5 py-2.5 text-sm font-medium text-slate-100 shadow-sm shadow-black/25 transition hover:border-fs-accent/45 hover:bg-white/[0.09] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-fs-accent/55"
+                        class="mt-6 inline-flex min-h-[3rem] items-center justify-center rounded-xl border border-white/[0.12] bg-white/[0.055] px-5 py-2.5 text-sm font-medium text-slate-100 shadow-sm shadow-black/25 transition hover:border-fs-accent/45 hover:bg-white/[0.09] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-fs-accent/55"
                     >
                         Choose Image
                     </button>
