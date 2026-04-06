@@ -232,4 +232,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     tryAgainBtn.addEventListener('click', () => resetToUpload());
+
+    const faceMesh = new FaceMesh({
+        locateFile: (file) => {
+          return `https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/${file}`;
+        }
+      });
+
+      faceMesh.onResults((results) => {
+        console.log("RESULTS:", results);
+      
+        if (results.multiFaceLandmarks) {
+          console.log("LANDMARKS:", results.multiFaceLandmarks[0]);
+        } else {
+          console.log("No face detected");
+        }
+      });
+
+      async function analyzeImage(imgElement) {
+        await faceMesh.send({ image: imgElement });
+      }
+
+      document.getElementById("image-input").addEventListener("change", (e) => {
+        const file = e.target.files[0];
+      
+        const img = new Image();
+        img.src = URL.createObjectURL(file);
+      
+        img.onload = async () => {
+          document.getElementById("result-image").src = img.src;
+          await analyzeImage(img);
+        };
+      });
 });
